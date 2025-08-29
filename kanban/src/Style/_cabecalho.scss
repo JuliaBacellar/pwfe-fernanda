@@ -1,0 +1,16 @@
+@use './variaveis' as *; 
+
+.conteiner{
+      width: 100vw;
+      padding: 10px; 
+      display: flex;
+      flex-direction: column;
+      background-color: $principal;
+
+}
+
+h1{
+      font-size: 18px;
+      color: $background;
+      
+}
